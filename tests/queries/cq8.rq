@@ -1,5 +1,5 @@
-PREFIX evidence: <https://example.org/honeypot/evidence/>
-PREFIX inter: <https://example.org/honeypot/interaction/>
+PREFIX evidence: <https://w3id.org/honeystuff/evidence/>
+PREFIX inter: <https://w3id.org/honeystuff/interaction/>
 
 # CQ8 Which sessions observed by different honeypots share common
 # credentials, commands, network identifiers, or file hashes?
