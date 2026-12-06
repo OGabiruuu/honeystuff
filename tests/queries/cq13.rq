@@ -1,4 +1,4 @@
-PREFIX evidence: <https://example.org/honeypot/evidence/>
+PREFIX evidence: <https://w3id.org/honeystuff/evidence/>
 
 # CQ 13: Which observations matching specified criteria
 # were collected across different honeypots, and which deployment and source

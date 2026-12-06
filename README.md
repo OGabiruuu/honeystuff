@@ -2,7 +2,7 @@
 
 An application ontology for integrating collected data, observations and analyses from independently operated honeypots using Semantic Web standards and Linked Data principles.
 
-The ontology's vocabulary is expressed in OWL using Turtle and organized into four implementation-independent vocabularies. It reuses UCO 1.5.0 and PROV-O (30 April 2013). The current namespace (`https://example.org/honeypot`) is provisional.
+The ontology's vocabulary is expressed in OWL using Turtle and organized into four implementation-independent vocabularies. It reuses UCO 1.5.0 and PROV-O (30 April 2013). The public ontology IRI is `https://w3id.org/honeystuff/`. See the [publication guide](docs/publication.md) for resolution and versioning.
 
 
 ### Usage and therms guide

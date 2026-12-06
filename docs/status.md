@@ -10,21 +10,14 @@ The tenth checklist item is covered by the [traceability review](./guides/tracea
 
 | Prefix | Namespace |
 |---|---|
-| `infra:` | `https://example.org/honeypot/infrastructure/` |
-| `inter:` | `https://example.org/honeypot/interaction/` |
-| `evidence:` | `https://example.org/honeypot/evidence/` |
-| `enrich:` | `https://example.org/honeypot/enrichment/` |
+| `infra:` | `https://w3id.org/honeystuff/infrastructure/` |
+| `inter:` | `https://w3id.org/honeystuff/interaction/` |
+| `evidence:` | `https://w3id.org/honeystuff/evidence/` |
+| `enrich:` | `https://w3id.org/honeystuff/enrichment/` |
 
 These are vocabulary namespaces. Published instances use persistent HTTP(S) IRIs under a controlled domain, with stable installation paths and UUID-based paths for named resources. Local tests without a publication domain can use UUID URNs. The [identity policy](./modeling/identity-policy.md) defines stable generation, current-state source lifecycles, explicit origin links, and migration. Publishers choose and manage their publication domains, identities, and HTTP resolution mechanisms.
 
-To replace the provisional vocabulary base before publication:
-
-1. Choose the final absolute ontology base IRI and preserve the module suffixes and local term names.
-2. Replace the exact string `https://example.org/honeypot` throughout the Turtle documents, catalog entries, and ontology documentation.
-3. Reload the entry ontology with the updated catalog and check all imports, version IRIs, term references, and annotations.
-4. Update any separately maintained queries or mappings using these namespaces.
-
-This vocabulary substitution must not rewrite assigned instance IRIs. Promoting local URNs or changing an instance publication domain requires the separate, documented migration process in the identity policy.
+The vocabulary base is `https://w3id.org/honeystuff`, with the entry ontology at `https://w3id.org/honeystuff/`. Local catalog entries, fixtures, queries, and documentation use this base. Assigned instance IRIs are preserved. See the [publication guide](publication.md) for deployment and versioning.
 
 
 ## Initial structural verification
