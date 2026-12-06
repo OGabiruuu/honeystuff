@@ -17,7 +17,7 @@ The tenth checklist item is covered by the [traceability review](./guides/tracea
 
 These are vocabulary namespaces. Published instances use persistent HTTP(S) IRIs under a controlled domain, with stable installation paths and UUID-based paths for named resources. Local tests without a publication domain can use UUID URNs. The [identity policy](./modeling/identity-policy.md) defines stable generation, current-state source lifecycles, explicit origin links, and migration. Publishers choose and manage their publication domains, identities, and HTTP resolution mechanisms.
 
-The vocabulary base is `https://w3id.org/honeystuff`, with the entry ontology at `https://w3id.org/honeystuff/`. Local catalog entries, fixtures, queries, and documentation use this base. Assigned instance IRIs are preserved. See the [publication guide](publication.md) for deployment and versioning; local preparation does not imply that the redirects are already deployed.
+The vocabulary base is `https://w3id.org/honeystuff`, with the entry ontology at `https://w3id.org/honeystuff/`. Local catalog entries, fixtures, queries, and documentation use this base. Assigned instance IRIs are preserved. See the [publication guide](publication.md) for deployment and versioning.
 
 
 ## Initial structural verification
