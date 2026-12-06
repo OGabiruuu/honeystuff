@@ -4,7 +4,7 @@
 
 This policy defines the meaning and scope of identifiers before source mappings are implemented. It applies to any honeypot implementation. It does not execute ingestion, reconcile historical records, or claim that JSON and SQL occurrences can always be matched.
 
-Vocabulary IRIs identify classes and properties. Instance IRIs identify installations, records, observations, and other resources. Changing the provisional vocabulary namespace must not rewrite already assigned instance IRIs. The publication convention applies to named instances of local or reused classes; existing external resource IRIs can be reused without reminting them.
+Vocabulary IRIs identify classes and properties. Instance IRIs identify installations, records, observations, and other resources. Changing a vocabulary namespace must not rewrite already assigned instance IRIs. The publication convention applies to named instances of local or reused classes; existing external resource IRIs can be reused without reminting them.
 
 ## Resource identity
 

@@ -1,10 +1,10 @@
 @prefix hpDemo: <https://example.org/honeypot-demo/> .
 
-@prefix infra: <https://example.org/honeypot/infrastructure/> .
-@prefix evidence: <https://example.org/honeypot/evidence/> .
-@prefix inter: <https://example.org/honeypot/interaction/> .
+@prefix infra: <https://w3id.org/honeystuff/infrastructure/> .
+@prefix evidence: <https://w3id.org/honeystuff/evidence/> .
+@prefix inter: <https://w3id.org/honeystuff/interaction/> .
 @prefix observable: <https://ontology.unifiedcyberontology.org/uco/observable/> .
-@prefix enrich: <https://example.org/honeypot/enrichment/> .
+@prefix enrich: <https://w3id.org/honeystuff/enrichment/> .
 
 @prefix core: <https://ontology.unifiedcyberontology.org/uco/core/> .
 @prefix prov: <http://www.w3.org/ns/prov#> .

@@ -13,13 +13,13 @@ The [entry ontology](../../ontology/honeypot.ttl) imports four vocabularies. Its
 
 The dependency direction is acyclic. Infrastructure and interactions do not depend on observation records or analytical results. A consumer may load only the lower-level vocabularies it needs; the entry ontology loads all four.
 
-The [XML catalog](../../ontology/catalog-v001.xml) resolves local ontology and version IRIs to their Turtle documents. Use it with a catalog-aware ontology loader, or explicitly load the documents with the same IRI mappings. A plain Turtle parser does not automatically apply catalogs or follow imports. The provisional namespace is not a hosted ontology service.
+The [XML catalog](../../ontology/catalog-v001.xml) resolves local ontology and version IRIs to their Turtle documents. Use it with a catalog-aware ontology loader, or explicitly load the documents with the same IRI mappings. A plain Turtle parser does not automatically apply catalogs or follow imports. Public vocabulary IRIs use w3id.org redirects; see the [publication guide](../publication.md).
 
 Direct external dependencies are versioned OWL imports. Their versions, semantics, and transitive-dependency limits are documented in [Vocabulary Reuse](./vocabulary-reuse.md). Loading the full import closure requires access to those external documents or a separately maintained local cache; such a cache is not bundled here.
 
 ## Class inventory
 
-The prefixes below abbreviate the provisional module namespaces, not source formats or software implementations.
+The prefixes below abbreviate the public module namespaces, not source formats or software implementations.
 
 Domain specializations and their additional properties are listed in the [interaction and protocol vocabulary](../guides/interaction-vocabulary.md), [artifact vocabulary](../guides/artifact-vocabulary.md), and [country/ASN enrichment vocabulary](../guides/geoip-vocabulary.md).
 
@@ -94,7 +94,7 @@ The table lists vocabulary namespaces for classes and properties. Published inst
 
 | Prefix | Namespace |
 |---|---|
-| `infra:` | `https://example.org/honeypot/infrastructure/` |
-| `inter:` | `https://example.org/honeypot/interaction/` |
-| `evidence:` | `https://example.org/honeypot/evidence/` |
-| `enrich:` | `https://example.org/honeypot/enrichment/` |
+| `infra:` | `https://w3id.org/honeystuff/infrastructure/` |
+| `inter:` | `https://w3id.org/honeystuff/interaction/` |
+| `evidence:` | `https://w3id.org/honeystuff/evidence/` |
+| `enrich:` | `https://w3id.org/honeystuff/enrichment/` |
